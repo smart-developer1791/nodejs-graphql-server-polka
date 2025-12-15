@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-graphql-server-polka",
+  "version": "1.0.0",
+  "description": "Minimal pure Node.js GraphQL server with GraphiQL UI, built with Polka and TypeScript",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node server.ts"
+  },
+  "keywords": ["nodejs","graphql","typescript","graphiql","polka"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@polka/parse": "^1.0.0-next.0",
+    "graphql": "^16.12.0",
+    "polka": "^0.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
